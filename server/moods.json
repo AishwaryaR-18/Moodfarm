@@ -1,0 +1,6 @@
+[
+  { "id": 1, "mood": "Happy" },
+  { "id": 2, "mood": "Sad" },
+  { "id": 3, "mood": "Excited" },
+  { "id": 4, "mood": "Angry" }
+]
